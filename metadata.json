@@ -1,0 +1,6 @@
+{
+  "name": "Lumiere Beauty Studio",
+  "description": "Premium luxury beauty salon specializing in hair styling, bridal makeup, facials, skin care, and advanced grooming, with mobile-responsive layouts and instant WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
